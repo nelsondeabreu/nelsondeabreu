@@ -1,7 +1,7 @@
 nome: Generate Snake Game
 em:
  Programação:
-   - cron: "0 0 * * *"
+   - cron: "0 0 * * *" # Corre todo dia à meia-noite
  workflow_dispatch:
 Empregos:
  Build:
@@ -12,7 +12,7 @@ Empregos:
      - nome: Gerar Animação de Cobra
        usos: Platano/snk@v3
        com:
-         github_user_name: ${{ nelsondeabreu }}
+         github_user_name: ${{ github.repository_owner }}
          Saídas: |
            dist/github-snake.svg
            dist/github-snake-dark.svg?palette=github-dark

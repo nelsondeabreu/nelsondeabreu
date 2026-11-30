@@ -2,7 +2,7 @@
 - 🔭 Hoje estou trabalhando com FRONT-END
 - 🌱 Estudando GSAP, THREE.JS
 - 👯 Estou procurando vaga remota de front-end
-- 📫 Meu whatsapp: (+244) 931557991
+- 📫 Meu whatsapp: (+244) 940713240
 - ⚡ Facto engraçado: Estou ficando calvo aos 23anos.
 <div>
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nelsondeabreu&show_icons=true&include_all_commits=true&commits_year=2026&theme=transparent" />
